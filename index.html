@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milano, Via Pizzi 17 | Loft, appartamenti e attici</title>
+<meta name="description" content="Via Pizzi 17, 20141 Milano: 6 loft nel cortile, 2 spazi su strada, 7 appartamenti e 3 attici. Piante, superfici, zona e capitolato.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231B4332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='28' fill='%23FFFFFF'%3E17%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body class="bg-white text-ink selection:bg-brand selection:text-white">
+<header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm border-b border-line">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+<div class="flex items-center shrink-0">
+<a href="#top" class="inline-flex items-center gap-2.5 group">
+<span class="w-8 h-8 bg-brand group-hover:bg-brand-hover text-white flex items-center justify-center transition-colors shrink-0" aria-hidden="true">
+<svg viewBox="0 0 24 24" class="w-4 h-4 fill-none stroke-current" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M4 20V9l8-5 8 5v11" /><path d="M9 20v-7h6v7" />
+</svg>
+</span>
+<span class="font-bold text-sm tracking-tight text-ink group-hover:text-brand transition-colors leading-tight inline-block">MILANO<br>VIA PIZZI 17</span>
+</a>
+</div>
+<nav class="hidden xl:flex items-center gap-0.5 2xl:gap-1 text-sm font-medium">
+<a href="#immobile" class="px-1.5 2xl:px-3 py-2 text-ink hover:text-brand hover:bg-pearl transition-colors whitespace-nowrap">L'Immobile</a>
+<a href="#zona" class="px-1.5 2xl:px-3 py-2 text-ink hover:text-brand hover:bg-pearl transition-colors whitespace-nowrap">La Zona</a>
+<a href="#stato-attuale" class="px-1.5 2xl:px-3 py-2 text-ink hover:text-brand hover:bg-pearl transition-colors whitespace-nowrap">Stato di Fatto</a>
+<a href="#progetto" class="px-1.5 2xl:px-3 py-2 text-ink hover:text-brand hover:bg-pearl transition-colors whitespace-nowrap">Proposta Progettuale</a>
+<a href="#dati-metrature" class="px-1.5 2xl:px-3 py-2 text-ink hover:text-brand hover:bg-pearl transition-colors whitespace-nowrap">Dati e Metrature</a>
+<a href="#contatti" class="px-1.5 2xl:px-3 py-2 text-ink hover:text-brand hover:bg-pearl transition-colors whitespace-nowrap">Contatti</a>
+</nav>
+<div class="flex items-center gap-2">
+<button onclick="openDossierModal()" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2 transition-colors cursor-pointer whitespace-nowrap">
+<i data-lucide="file-text" class="w-4 h-4"></i><span class="hidden 2xl:inline">Richiedi Dossier / Contatti</span><span class="hidden sm:inline 2xl:hidden">Dossier / Contatti</span><span class="sm:hidden">Dossier</span>
+</button>
+<button onclick="toggleMobileMenu()" class="xl:hidden p-2 border border-line text-ink hover:bg-pearl" aria-label="Menu">
+<i data-lucide="menu" class="w-5 h-5"></i>
+</button>
+</div>
+</div>
+<div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-line px-4 py-3 space-y-1">
+<a href="#immobile" onclick="toggleMobileMenu()" class="block px-3 py-2 text-sm font-medium hover:bg-pearl">L'Immobile</a>
+<a href="#zona" onclick="toggleMobileMenu()" class="block px-3 py-2 text-sm font-medium hover:bg-pearl">La Zona</a>
+<a href="#stato-attuale" onclick="toggleMobileMenu()" class="block px-3 py-2 text-sm font-medium hover:bg-pearl">Stato di Fatto</a>
+<a href="#progetto" onclick="toggleMobileMenu()" class="block px-3 py-2 text-sm font-medium hover:bg-pearl">Proposta Progettuale</a>
+<a href="#dati-metrature" onclick="toggleMobileMenu()" class="block px-3 py-2 text-sm font-medium hover:bg-pearl">Dati e Metrature</a>
+<a href="#contatti" onclick="toggleMobileMenu()" class="block px-3 py-2 text-sm font-medium text-brand hover:bg-pearl">Contatti</a>
+</div>
+</header>
+<section id="top" class="pt-16 bg-white border-b border-line">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 items-stretch">
+<div class="lg:col-span-6 p-5 sm:p-8 lg:p-9 xl:p-10 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-line">
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="font-mono-tech text-[11px] uppercase tracking-widest px-2.5 py-1 border border-ink text-ink font-semibold">20141 - Milano</span>
+<span class="font-mono-tech text-[11px] uppercase tracking-widest px-2.5 py-1 border border-brand text-brand bg-brand-tint font-semibold">Ripamonti · Symbiosis</span>
+<span class="font-mono-tech text-[11px] uppercase tracking-widest px-2.5 py-1 border border-line text-muted">Loft, Appartamenti e Attici</span>
+</div>
+<h1 class="text-3xl sm:text-4xl xl:text-[42px] font-bold tracking-tight text-ink leading-[1.1] mb-5">Milano<br>Via Pizzi 17</h1>
+<div class="grid grid-cols-1 sm:grid-cols-2 border border-line mb-5">
+<div class="p-3.5 border-b sm:border-b-0 sm:border-r border-line bg-pearl/50 flex flex-col justify-center">
+<div class="font-mono-tech text-[9.5px] xl:text-[10px] uppercase tracking-normal text-muted mb-1 whitespace-nowrap">Vendita</div>
+<div class="font-semibold text-sm text-ink">Agenzia Immobiliare</div>
+<div class="font-mono-tech text-[11px] text-muted mt-0.5">Via Esempio 1, 20100 - Milano</div>
+</div>
+<div class="p-3.5 bg-pearl/50 flex flex-col justify-center">
+<div class="font-mono-tech text-[9.5px] xl:text-[10px] uppercase tracking-normal text-muted mb-1 whitespace-nowrap">Studio di Progettazione</div>
+<div class="font-semibold text-sm text-ink whitespace-nowrap">Studio CROTTI</div>
+<div class="font-mono-tech text-[11px] text-muted mt-0.5">Corso Duca degli Abruzzi 27, 10129 - Torino</div>
+</div>
+</div>
+<p class="text-sm text-muted leading-relaxed text-justify mb-3">
+Uno stabile d'angolo a sud di Porta Romana, tra Via Ripamonti e il quartiere Symbiosis. La proprietà è formata da <strong class="text-ink">due edifici</strong> attorno a un <strong class="text-ink">cortile interno privato</strong>: la palazzina su <strong class="text-ink">Via Pizzi</strong> e Via Foggia e, sul fondo, un vecchio laboratorio artigiano. Il progetto li trasforma in <strong class="text-ink">18 unità</strong>.
+</p>
+<p class="text-sm text-muted leading-relaxed text-justify mb-3">
+Il laboratorio diventa la <strong class="text-ink">manica dei loft</strong>: 6 loft indipendenti con ingresso dal cortile, soggiorno alto <strong class="text-ink">4,70 metri</strong> e soppalco. La palazzina ospita <strong class="text-ink">2 spazi su strada</strong> al piano terreno e <strong class="text-ink">7 appartamenti</strong> ai piani superiori.
+</p>
+<p class="text-sm text-muted leading-relaxed text-justify mb-6">
+Il sottotetto della palazzina diventa abitabile con <strong class="text-ink">3 attici</strong>. Le superfici utili vanno da <strong class="text-ink">35 a 110 mq</strong>, con capitolato personalizzabile e opzione <strong class="text-ink">«chiavi in mano»</strong> per ricevere la casa già arredata.
+</p>
+</div>
+</div>
+<div class="lg:col-span-6 bg-white flex flex-col justify-between">
+<div class="relative flex-1 bg-white flex items-center justify-center">
+<div id="hero-view-photo" class="w-full relative">
+<img src="images/1_FOTO_01_VIA PIZZI.jpg" alt="La palazzina di Via Pizzi 17, 20141 - Milano" class="w-full h-auto block photo-protected" draggable="false" oncontextmenu="return false;" />
+<div class="absolute top-3 left-3 bg-white/95 border border-line px-3 py-1.5 font-mono-tech text-[11px] uppercase tracking-wider text-ink whitespace-nowrap">VIA PIZZI 17, 20141 - MILANO</div>
+</div>
+<div id="hero-view-sv" class="hidden w-full h-full flex flex-col">
+<iframe title="Google Street View — Via Pizzi 17, 20141 - Milano" src="https://maps.google.com/maps?q=&layer=c&cbll=45.4371942,9.2025996&cbp=11,0,0,0,0&output=svembed" class="w-full flex-1 min-h-[340px] lg:min-h-[430px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<div class="bg-pearl/95 border-t border-line px-4 py-2 text-[11px] font-mono-tech text-muted">Vista interattiva Google Street View su Via Pizzi 17, 20141 - Milano.</div>
+</div>
+<div id="hero-view-map" class="hidden w-full h-full">
+<iframe title="Mappa Satellitare Google — Via Pizzi 17, 20141 - Milano" src="https://maps.google.com/maps?q=Via+Pizzi+17,+20141+Milano+MI&t=k&z=19&ie=UTF8&iwloc=&output=embed" class="w-full h-full min-h-[340px] lg:min-h-[450px] border-0" loading="lazy" allowfullscreen></iframe>
+</div>
+</div>
+<div class="bg-white border-t border-line px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+<div class="inline-flex border border-line bg-pearl p-0.5">
+<button id="hero-tab-photo" onclick="setHeroMedia('photo')" class="px-3 py-1.5 text-xs font-semibold bg-brand text-white cursor-pointer">Foto Facciata</button>
+<button id="hero-tab-sv" onclick="setHeroMedia('sv')" class="px-3 py-1.5 text-xs font-semibold text-ink hover:bg-white cursor-pointer">Street View</button>
+<button id="hero-tab-map" onclick="setHeroMedia('map')" class="px-3 py-1.5 text-xs font-semibold text-ink hover:bg-white cursor-pointer">Mappa Satellitare</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="immobile" class="scroll-mt-16 bg-pearl border-b border-line py-10 sm:py-12 lg:py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6 lg:space-y-8">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-8">
+<div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-1.5">01 / L'Immobile — Posizione, Complesso Immobiliare, Punti di Forza & Galleria</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Lo Stabile & Capitolato</h2>
+</div>
+<p class="text-[13px] sm:text-sm text-muted max-w-2xl text-justify leading-relaxed">Un lotto d'angolo tra Via Pizzi e Via Foggia, con due edifici separati dal cortile: la palazzina sulla strada e la manica dei loft sul fondo, lunga trenta metri. Due box auto completano la proprietà.</p>
+</div>
+<div id="position-showcase-row" class="flex flex-col lg:flex-row gap-4 lg:gap-5 items-stretch">
+<div id="position-left-box" class="lg:w-[46%] bento-card p-2.5 bg-white flex flex-col justify-between shrink-0">
+<div class="bg-pearl overflow-hidden flex-1">
+<img src="images/1_FOTO_02_VISTA DALL ALTO.jpg" alt="Lo stabile visto dall'alto" draggable="false" oncontextmenu="return false;" class="w-full h-full object-cover block photo-protected" />
+</div>
+<div id="position-left-caption" class="pt-2 flex items-center justify-between font-mono-tech text-[10px] sm:text-[11px] uppercase tracking-wider text-muted shrink-0">
+<span>POSIZIONE</span><span>VIA PIZZI 17, 20141 - MILANO</span>
+</div>
+</div>
+<div id="position-right-box" class="flex-1 min-w-0 flex flex-col justify-between gap-4">
+<div id="position-right-top" class="bento-card p-4 sm:p-5 bg-white">
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Posizione · Inquadramento Urbano</div>
+<h3 class="text-lg sm:text-xl font-bold text-ink mb-2.5">Uno Stabile d'Angolo con Cortile, a Sud di Porta Romana</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-[13px] text-muted leading-snug text-justify">
+<p>La palazzina guarda Via Pizzi e Via Foggia. Dietro, protetto dalla strada, c'è il cortile; dall'altra parte corre la manica dei loft, che si affaccia solo qui.</p>
+<p>Il portone è su Via Pizzi. Il passo carraio su Via Foggia porta al cortile, quello su Via Pizzi ai due box: loft e palazzina possono funzionare in modo autonomo.</p>
+</div>
+</div>
+<div id="position-right-bottom" class="bento-card p-2.5 bg-white">
+<div class="justified-row flex flex-col sm:flex-row gap-2.5 items-start"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_03_CORTILE.jpg" alt="Il cortile tra i loft e la palazzina" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_04_FRONTE SU VIA PIZZI.jpg" alt="Il fronte della palazzina su Via Pizzi" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div>
+<div class="pt-2 flex items-center justify-between font-mono-tech text-[10px] sm:text-[11px] uppercase tracking-wider text-muted">
+<span>IL CORTILE</span><span>IL FRONTE SU VIA PIZZI</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bento-card p-6 sm:p-7 bg-white">
+<div id="complex-showcase-row" class="flex flex-col lg:flex-row gap-6 items-stretch">
+<div id="complex-left-box" class="lg:w-[32%] bg-pearl border border-line overflow-hidden shrink-0"><img src="images/1_FOTO_05_CORTILE CON ALBERI.jpg" alt="Il cortile alberato con la manica dei loft" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div>
+<div id="complex-mid-box" class="flex-1 min-w-0 flex flex-col justify-between gap-4">
+<div id="complex-mid-text">
+<div class="font-mono-tech text-[11px] uppercase text-brand font-semibold mb-1">L'immobile · Descrizione Complesso</div>
+<h3 class="text-xl font-bold text-ink mb-3">Due Edifici, un Cortile</h3>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-3">La manica dei loft era un laboratorio artigiano con un deposito sotto il tetto. Il progetto la divide in sei loft indipendenti: una scala di metallo nero sale al soppalco e poi al sottotetto, illuminato da due lucernari.</p>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify">La palazzina ha quattro piani e un tetto nuovo in lamiera grigia. Gli abbaini sono in linea con le finestre dei piani di sotto e si aprono su terrazzi con fioriere. Scala e ascensore servono tutti i piani.</p>
+</div>
+<div id="complex-mid-photos" class="justified-row flex flex-col sm:flex-row gap-3 items-start mt-auto"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_06_LOFT SOGGIORNO.jpg" alt="Il soggiorno di un loft" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_07_ATTICO.jpg" alt="Il soggiorno di un attico" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div>
+</div>
+<div id="complex-right-box" class="lg:w-[20%] bg-pearl border border-line overflow-hidden shrink-0"><img src="images/1_FOTO_08_LOFT SCALA.jpg" alt="La scala nera di un loft" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div>
+</div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Il progetto · Loft, appartamenti e attici</div>
+<h3 class="text-xl sm:text-2xl font-bold text-ink mb-4">Un vecchio laboratorio e una palazzina, 18 nuove unità</h3>
+<div class="two-col text-sm text-muted leading-relaxed text-justify">
+<p>Al <strong class="text-ink">piano terreno</strong> della palazzina ci sono due spazi su strada (7 e 8), alti <strong class="text-ink">4,05 metri</strong>: <strong class="text-ink">61</strong> e <strong class="text-ink">83 mq</strong> di superficie utile, adatti a studi e uffici, con ingresso dall'androne.</p>
+<p>Il <strong class="text-ink">primo</strong> e il <strong class="text-ink">secondo piano</strong>, alti <strong class="text-ink">3,17 metri</strong>, hanno due appartamenti ciascuno: un bilocale di <strong class="text-ink">61 mq</strong> e un quadrilocale di <strong class="text-ink">110 mq</strong> con doppi servizi, tutti con balconi.</p>
+<p>Il <strong class="text-ink">terzo piano</strong>, alto <strong class="text-ink">3,06 metri</strong>, accoglie tre appartamenti (13 – 15) da <strong class="text-ink">51</strong> a <strong class="text-ink">61 mq</strong>.</p>
+<p>Nel <strong class="text-ink">sottotetto</strong> nascono tre attici (16 – 18) da <strong class="text-ink">35</strong> a <strong class="text-ink">62 mq</strong>, con abbaini e terrazzi.</p>
+<p>I sei <strong class="text-ink">loft nel cortile</strong> hanno <strong class="text-ink">37 mq</strong> di superficie utile tra piano terreno e soppalco, più un sottotetto a uso sgombero.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 border-t border-l border-line">
+<div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between ">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P00 · TERRENO</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 4,05 m</span></div>
+<h3 class="font-bold text-base text-ink mb-2">Due spazi su strada e box</h3>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Spazi 7 e 8, da 61 e 83 mq di superficie utile, con ingresso dall'androne. Accanto, due box auto con accesso da Via Pizzi.</p>
+</div>
+<div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piano:</span><span class="whitespace-nowrap">202 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piano:</span><span class="whitespace-nowrap">144 mq</span></div></div>
+</div>
+<div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between ">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P01 / P02</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 3,17 m</span></div>
+<h3 class="font-bold text-base text-ink mb-2">Due appartamenti per piano</h3>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Appartamenti 9 – 12: per ogni piano un bilocale di 61 mq e un quadrilocale di 110 mq di superficie utile, con balconi.</p>
+</div>
+<div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piani:</span><span class="whitespace-nowrap">469 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piani:</span><span class="whitespace-nowrap">342 mq</span></div></div>
+</div>
+<div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between ">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P03 · PIANO 3°</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 3,06 m</span></div>
+<h3 class="font-bold text-base text-ink mb-2">Tre appartamenti</h3>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Appartamenti 13 – 15, da 51 a 61 mq di superficie utile, tutti con balcone.</p>
+</div>
+<div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piano:</span><span class="whitespace-nowrap">229 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piano:</span><span class="whitespace-nowrap">170 mq</span></div></div>
+</div>
+<div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between ">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P04 · SOTTOTETTO</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">3 attici</span></div>
+<h3 class="font-bold text-base text-ink mb-2">Attici con terrazzo</h3>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Attici 16 – 18, da 35 a 62 mq di superficie utile, sotto il tetto nuovo in lamiera, con abbaini e fioriere.</p>
+</div>
+<div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piano:</span><span class="whitespace-nowrap">180 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piano:</span><span class="whitespace-nowrap">134 mq</span></div></div>
+</div>
+<div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between md:col-span-2 xl:col-span-1">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-ink text-white whitespace-nowrap">LOFT NEL CORTILE</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 4,70 m</span></div>
+<h3 class="font-bold text-base text-ink mb-2">Sei loft indipendenti</h3>
+<p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Loft 1 – 6, da 37 mq di superficie utile, ognuno con il suo ingresso dal cortile, soppalco e sottotetto a uso sgombero.</p>
+</div>
+<div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. loft:</span><span class="whitespace-nowrap">292 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. loft:</span><span class="whitespace-nowrap">222 mq</span></div></div>
+</div>
+</div>
+<p class="text-[11px] text-muted -mt-3 lg:-mt-5">S.C.V. = superficie commerciale vendibile, S.U. = superficie utile.</p>
+<div class="bento-card bg-white overflow-hidden" id="modello-stabile">
+<div class="p-6 sm:p-8 pb-5 sm:pb-6 border-b border-line"><div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Il progetto · Modello tridimensionale</div><h3 class="text-xl sm:text-2xl font-bold text-ink mb-2">Lo stabile, un piano alla volta</h3><p class="text-sm text-muted">Trascina il modello per girarlo. Scegli un piano per aprirlo, poi il numero di una casa per vedere le sue superfici.</p></div>
+<div id="modello"><div class="bg-pearl border-b border-line p-3 sm:p-4 flex flex-wrap gap-1.5" role="group" aria-label="Piano da aprire"><button type="button" data-piano="tutto" aria-pressed="true" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Tutto lo stabile</button><button type="button" data-piano="P0" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Piano terreno</button><button type="button" data-piano="P1" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Piano 1°</button><button type="button" data-piano="P2" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Piano 2°</button><button type="button" data-piano="P3" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Piano 3°</button><button type="button" data-piano="P4" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Sottotetto</button><button type="button" data-piano="L1" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Loft | Soppalco</button><button type="button" data-piano="L2" aria-pressed="false" class="mpill px-3 py-1.5 text-xs font-semibold border cursor-pointer whitespace-nowrap">Loft | Sottotetto</button></div><div class="tela" tabindex="0" role="group" aria-label="Modello dello stabile. Le frecce destra e sinistra lo fanno ruotare."><canvas></canvas><div class="numeri"></div><div class="scelta" hidden aria-live="polite"></div></div></div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8 items-stretch">
+<div class="lg:col-span-3 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-line pb-4 lg:pb-0 lg:pr-6">
+<div><div class="font-mono-tech text-xs uppercase tracking-wider text-brand font-semibold mb-2">L'immobile</div><h3 class="text-2xl sm:text-3xl font-bold text-ink leading-tight">I punti di forza</h3></div>
+<p class="text-xs text-muted mt-4 text-justify">Quattro caratteri dello stabile di Via Pizzi 17: tagli diversi, un cortile privato, tre ingressi e soffitti alti.</p>
+</div>
+<div class="lg:col-span-9 justified-row flex flex-col sm:flex-row gap-4 items-start"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_09_MANICA DEI LOFT.jpg" alt="La manica dei loft vista dai ballatoi" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_10_TERRAZZO.jpg" alt="Il terrazzo degli attici" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_11_SOGGIORNO.jpg" alt="Il soggiorno di un appartamento" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 pt-6 border-t border-line items-start">
+<div class="border-l-2 border-brand pl-4">
+<h4 class="font-bold text-sm text-ink mb-2">Tagli Diversi, dal Loft al Quadrilocale</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Dal loft di 37 mq all'appartamento di 110 mq di superficie utile. Si può acquistare l'intero stabile, la sola manica dei loft oppure una casa alla volta.</p>
+</div>
+<div class="border-l-2 border-brand pl-4">
+<h4 class="font-bold text-sm text-ink mb-2">Un Cortile Privato e Silenzioso</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Il cortile separa i due edifici ed è pavimentato in pietra di Luserna e ciottoli di fiume, con due alberi. I loft si affacciano solo qui, lontano dal traffico.</p>
+</div>
+<div class="border-l-2 border-brand pl-4">
+<h4 class="font-bold text-sm text-ink mb-2">Tre Ingressi da Due Strade</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Il portone su Via Pizzi, il passo carraio su Via Foggia e quello di Via Pizzi verso i due box. Loft e palazzina possono funzionare in modo autonomo.</p>
+</div>
+<div class="border-l-2 border-brand pl-4">
+<h4 class="font-bold text-sm text-ink mb-2">Soffitti Alti a Ogni Piano</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">4,05 metri al piano terreno, 3,17 al primo e al secondo piano, 3,06 al terzo. Nei loft il soggiorno arriva a 4,70 metri.</p>
+</div>
+<div class="md:col-span-2 lg:col-span-1 md:max-w-sm lg:max-w-none md:mx-auto w-full bg-pearl border border-line overflow-hidden"><img src="images/1_FOTO_12_LOFT SOPPALCO.jpg" alt="Il soppalco di un loft" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sun" class="w-5 h-5"></i></div>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Luce & affacci</div>
+<h3 class="text-lg font-bold text-ink mb-3">Esposizione e luce naturale</h3>
+<div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>L'angolo tra due strade e il cortile portano la luce naturale in ogni casa:</p><ul class="list-disc pl-5 space-y-1.5 text-left" style="list-style:disc;padding-left:1.25rem"><li><strong class="text-ink">Fronte strada</strong> su Via Pizzi e Via Foggia</li><li><strong class="text-ink">Cortile interno</strong> privato, più riservato e silenzioso</li><li><strong class="text-ink">Vetrate a doppia altezza</strong> nei loft e lucernari nei sottotetti</li></ul><p>Ambienti luminosi e ariosi, piacevoli da vivere in ogni stagione.</p></div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sliders" class="w-5 h-5"></i></div>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Finiture contemporanee</div>
+<h3 class="text-lg font-bold text-ink mb-3">Capitolato personalizzabile</h3>
+<div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Ogni appartamento si consegna con un <strong class="text-ink">capitolato</strong> che offre già una scelta tra materiali e finiture selezionati, pensati per unire il carattere dello stabile a un gusto contemporaneo.</p><p>Chi desidera di più può scegliere nell'<strong class="text-ink">extra-capitolato</strong> materiali e finiture alternativi, con un supporto progettuale dedicato che accompagna l'acquirente nelle scelte e negli abbinamenti, per una casa che rispecchi il proprio stile.</p><p>La personalizzazione si definisce prima della consegna, così da ricevere l'appartamento già finito secondo i propri gusti, senza lavori successivi.</p></div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="key-round" class="w-5 h-5"></i></div>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Pronto da abitare</div>
+<h3 class="text-lg font-bold text-ink mb-3">Opzione «Chiavi in mano»</h3>
+<div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Si offre la possibilità di avere l'appartamento <strong class="text-ink">arredato in ogni ambiente</strong>, scegliendo a catalogo:</p><ul class="list-disc pl-5 space-y-1.5 text-left" style="list-style:disc;padding-left:1.25rem"><li><strong class="text-ink">Cucina</strong> completa di elettrodomestici</li><li><strong class="text-ink">Cabine armadio</strong> attrezzate</li><li><strong class="text-ink">Bagni</strong> completi, con box doccia e zona lavanderia</li><li><strong class="text-ink">Arredi</strong> per il soggiorno, le camere e ogni altro ambiente</li></ul><p>Le planimetrie arredate suggeriscono come si può vivere ogni appartamento. Ogni proposta può essere progettata e personalizzata secondo le esigenze dell'acquirente.</p></div>
+</div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-line pb-4 mb-6">
+<div>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold">L'immobile · Esterni & Interni</div>
+<h3 class="text-xl font-bold text-ink mt-1">Galleria Fotografica</h3>
+</div>
+<span class="font-mono-tech text-xs text-muted whitespace-nowrap">7 immagini · Proporzioni originali</span>
+</div>
+<div class="space-y-4"><div class="justified-row flex flex-col sm:flex-row gap-4 items-start"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_13_LOFT SOPPALCO BLU.jpg" alt="Il soppalco di un loft" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_14_CUCINA.jpg" alt="Cucina e pranzo di un appartamento" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div><div class="justified-row flex flex-col sm:flex-row gap-4 items-start"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_15_CAMERA.jpg" alt="La camera doppia di un appartamento" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_16_ATTICO CAMERA.jpg" alt="La camera di un attico" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_17_LOFT PRANZO.jpg" alt="Il pranzo di un loft" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div><div class="justified-row flex flex-col sm:flex-row gap-4 items-start"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_19_PRIMA CORTILE.jpg" alt="Il cortile prima dei lavori" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_20_PRIMA LABORATORIO ESTERNO.jpg" alt="Il laboratorio prima dei lavori" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div></div>
+</div>
+</div>
+</section>
+<section id="zona" class="scroll-mt-16 bg-white border-b border-line py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+<div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">02 / Milano — Quartiere, Cultura, Ambiti di Sviluppo, Parchi, Servizi e Trasporti</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Il Quartiere e il Contesto</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="bento-card border-brand bg-brand-tint p-6 sm:p-7 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 mb-3">
+<span class="font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-brand text-white font-semibold whitespace-nowrap">Tram, Metro e Treno</span>
+<span class="font-mono-tech text-xs font-semibold text-brand whitespace-nowrap">237 M DAL TRAM</span>
+</div>
+<h3 class="text-lg sm:text-xl font-bold text-ink mb-2">Il tram su Via Ripamonti, la metropolitana M3 e lo Scalo di Porta Romana</h3>
+<p class="text-sm text-muted leading-relaxed text-justify">La fermata del <strong class="text-ink">tram di Via Ripamonti</strong>, all'altezza di Via Quaranta, è a <strong class="text-ink">237 metri</strong> e porta verso il centro. Nel raggio di 1,4 km ci sono due stazioni della <strong class="text-ink">metropolitana M3</strong>, Lodi TIBB e Brenta, e la fermata ferroviaria di <strong class="text-ink">Milano Scalo Romana</strong>. Il Duomo è a 3,1 km in linea d'aria.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-brand/20 flex flex-wrap items-center justify-between gap-2 font-mono-tech text-[11px] text-ink">
+<span>Tram Ripamonti: 237 m</span>
+<span class="text-brand font-semibold">Metro M3: 1,2 km · Duomo: 3,1 km</span>
+</div>
+</div>
+<div class="bento-card border-brand bg-brand-tint p-6 sm:p-7 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 mb-3">
+<span class="font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-ink text-white font-semibold whitespace-nowrap">Symbiosis · Scalo Romana</span>
+<span class="font-mono-tech text-xs font-semibold text-brand whitespace-nowrap">617 M DALLO STABILE</span>
+</div>
+<h3 class="text-lg sm:text-xl font-bold text-ink mb-2">Una delle parti di Milano che cambiano di più: uffici, residenze, parco</h3>
+<p class="text-sm text-muted leading-relaxed text-justify">A <strong class="text-ink">617 metri</strong> c'è il quartiere <strong class="text-ink">Symbiosis</strong>, intorno a Piazza Olivetti. A marzo 2026 è partito il cantiere di <strong class="text-ink">Vitae</strong>: oltre <strong class="text-ink">11.000 mq</strong> progettati da Carlo Ratti Associati, con fine lavori prevista entro il 2027. Nell'ex Scalo di Porta Romana il Villaggio Olimpico è già diventato una <strong class="text-ink">residenza per studenti</strong> e il piano prevede un grande parco centrale, case e uffici.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-brand/20 flex flex-wrap items-center justify-between gap-2 font-mono-tech text-[11px] text-ink">
+<span>Vitae: fine lavori prevista entro il 2027</span>
+<span class="text-brand font-semibold">Ex Scalo Romana: parco, case e uffici</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="flex items-center justify-between border-b border-line pb-4 mb-5">
+<div class="flex items-center gap-3"><div class="w-9 h-9 bg-brand text-white flex items-center justify-center"><i data-lucide="home" class="w-4 h-4"></i></div><div><div class="font-mono-tech text-[11px] uppercase text-muted">Profilo Residenziale</div><h3 class="text-lg font-bold text-ink">Per chi acquista per abitare</h3></div></div>
+<span class="font-mono-tech text-xs px-2.5 py-1 bg-pearl border border-line text-ink whitespace-nowrap">Milano Sud</span>
+</div>
+<ul class="space-y-3 text-sm text-muted text-justify">
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Cortile e silenzio:</strong> I loft non hanno finestre sulla strada e ogni casa può contare su un cortile privato.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Spesa a pochi passi:</strong> Quattro supermercati e due farmacie entro 400 metri.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Il centro senza auto:</strong> La fermata del tram di Via Ripamonti è a 237 metri; due stazioni della M3 e la fermata ferroviaria di Milano Scalo Romana entro 1,4 km.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Arte vicino a casa:</strong> Fondazione ICA Milano a 415 metri e Fondazione Prada a 822 metri.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Spazi flessibili:</strong> Soppalchi, studi e stanze in più per chi lavora da casa.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Balconi e terrazzi:</strong> Gli appartamenti hanno balconi, gli attici terrazzi con fioriere.</span></li>
+</ul>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-pearl/40">
+<div class="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4 mb-5">
+<div class="flex items-center gap-3"><div class="w-9 h-9 bg-ink text-white flex items-center justify-center"><i data-lucide="trending-up" class="w-4 h-4"></i></div><div><div class="font-mono-tech text-[11px] uppercase text-muted">Profilo Investitore</div><h3 class="text-lg font-bold text-ink">Per chi acquista a reddito / investimento</h3></div></div>
+<span class="font-mono-tech text-xs px-2.5 py-1 bg-brand-tint border border-brand/30 text-brand font-semibold whitespace-nowrap">18 unità di progetto</span>
+</div>
+<ul class="space-y-3 text-sm text-muted text-justify">
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Diciotto unità in due edifici:</strong> Si possono vendere o affittare separatamente, con tempi diversi per loft e palazzina.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Tagli piccoli:</strong> Dieci unità su diciotto hanno meno di 60 mq di superficie utile.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Uffici vicini:</strong> Il quartiere Symbiosis e la sede milanese di Moncler, con più di 700 persone, tra Via Ripamonti e l’ex scalo ferroviario.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Università e scuole:</strong> Università Bocconi a 1,6 km, scuola internazionale ICS a 310 metri e residenza per studenti nell’ex Villaggio Olimpico.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Più superficie utile:</strong> Soppalchi e sottotetto abitabile aumentano la superficie utile dello stabile rispetto allo stato attuale.</span></li>
+<li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Vendita flessibile:</strong> L’intero stabile, la sola manica dei loft oppure una casa alla volta.</span></li>
+</ul>
+</div>
+</div>
+<div class="bento-card">
+<div class="border-b border-line bg-pearl px-4 sm:px-6 pt-4 flex items-center justify-between flex-wrap gap-3">
+<div class="flex items-center gap-1 overflow-x-auto no-scrollbar" id="neighborhood-tabs" role="tablist"></div>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted pb-3 hidden sm:block whitespace-nowrap">DISTANZE IN LINEA D'ARIA DA VIA PIZZI 17</div>
+</div>
+<div id="neighborhood-content" class="p-6 sm:p-8"></div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-pearl/20">
+<div id="cultura-top-row" class="flex flex-col lg:flex-row gap-6 items-start mb-8">
+<div id="cultura-left-box" class="lg:w-[48%] bg-pearl border border-line overflow-hidden shrink-0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Milano_piazza_Duomo.jpg/960px-Milano_piazza_Duomo.jpg" alt="Piazza del Duomo a Milano" draggable="false" class="w-full h-auto block photo-protected" /></div>
+<div id="cultura-right-box" class="flex-1 min-w-0 bg-white border border-line p-6 sm:p-7 flex flex-col justify-between">
+<div>
+<div class="font-mono-tech text-[11px] uppercase text-brand font-semibold mb-1">L'Architettura di Milano</div>
+<h3 class="text-2xl font-bold text-ink mb-4">Tra storia, cultura e arte contemporanea</h3>
+<div class="space-y-3.5 text-sm text-muted leading-relaxed text-justify">
+<div><strong class="text-ink block mb-1">Il Duomo e il centro storico</strong>Il Duomo, iniziato nel 1386, è il cuore della città. Dallo stabile dista 3,1 km in linea d'aria e il tram di Via Ripamonti porta verso il centro.</div>
+<div><strong class="text-ink block mb-1">Porta Romana</strong>L'arco di fine Cinquecento ricorda la strada che da Milano andava a Roma. Oggi dà il nome a una delle zone più richieste della città, tra ristoranti, teatri e università.</div>
+<div><strong class="text-ink block mb-1">Una Milano nata industriale</strong>A sud di Porta Romana case, officine e magazzini sono cresciuti vicini. Molti edifici produttivi hanno cambiato uso e oggi ospitano uffici, studi e spazi per l'arte.</div>
+</div>
+</div>
+</div>
+</div>
+<div id="cultura-bottom-row" class="flex flex-col lg:flex-row gap-6 items-start">
+<div id="cultura-teatro-box" class="lg:w-[25%] bg-white border border-line p-5 flex flex-col justify-between gap-4">
+<div class="bg-pearl border border-line overflow-hidden"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fondazione_prada%2C_milano%2C_cortile_01.JPG/960px-Fondazione_prada%2C_milano%2C_cortile_01.JPG" alt="Il cortile della Fondazione Prada" draggable="false" class="w-full h-auto block photo-protected" /></div>
+<div>
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold">Il Museo di Zona</div>
+<h4 class="font-bold text-base text-ink mt-1 mb-2">Fondazione Prada</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">In Largo Isarco, a 822 metri, un'antica distilleria è diventata uno dei luoghi d'arte più visitati di Milano, con mostre, cinema e una torre aperta sulla città.</p>
+</div>
+</div>
+<div id="cultura-mid-box" class="lg:w-[32%] bg-pearl border border-line overflow-hidden shrink-0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Porta_Romana_%28Milano%29_01.jpg/960px-Porta_Romana_%28Milano%29_01.jpg" alt="L'arco di Porta Romana" draggable="false" class="w-full h-auto block photo-protected" /></div>
+<div id="cultura-cards-box" class="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-2 gap-4 items-start">
+<div class="bg-white border border-line p-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold">Arte</div>
+<h4 class="font-bold text-sm text-ink mt-1 mb-2">Fondazione ICA Milano</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">In Via Orobia, a 415 metri, un istituto per le arti contemporanee ospita mostre ed eventi in un ex spazio industriale.</p>
+</div>
+<div class="bg-white border border-line p-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold">Università</div>
+<h4 class="font-bold text-sm text-ink mt-1 mb-2">Il volto accademico di Milano</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">L’Università Bocconi è a 1,6 km, la sede centrale della Statale in Via Festa del Perdono a 2,7 km. ICS Milan International School è a 310 metri.</p>
+</div>
+<div class="bg-white border border-line p-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold">Verde</div>
+<h4 class="font-bold text-sm text-ink mt-1 mb-2">Tre parchi entro due chilometri</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Parco Alessandrina Ravizza, Parco della Vettabbia e Parco della Resistenza, tutti a meno di 2 km in linea d’aria.</p>
+</div>
+<div class="bg-pearl border border-line overflow-hidden"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Milano_-_parco_Ravizza_-_01.jpg/960px-Milano_-_parco_Ravizza_-_01.jpg" alt="Il Parco Alessandrina Ravizza" draggable="false" class="w-full h-auto block photo-protected" /></div>
+</div>
+</div>
+</div>
+<div class="bento-card p-6 sm:p-8 bg-white">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 mb-6 items-start">
+<div class="lg:col-span-4 border-l-2 border-brand pl-4 flex flex-col justify-center">
+<div class="font-mono-tech text-[11px] uppercase text-brand font-semibold mb-1">Ambiti di sviluppo</div>
+<h3 class="text-2xl font-bold text-ink mb-2">Un quartiere in crescita, una grande opportunità</h3>
+<p class="text-xs text-muted leading-relaxed text-justify">Tra Via Ripamonti e l'ex Scalo di Porta Romana ci sono alcuni dei cantieri più grandi della città: uffici, case, un parco e una residenza per studenti.</p>
+</div>
+<div class="lg:col-span-3 border-l-2 border-line pl-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold mb-1">Uffici · Piazza Olivetti</div>
+<h4 class="font-bold text-sm text-ink mb-2">Symbiosis e Vitae</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Vitae aggiunge al quartiere oltre 11.000 mq e una piazza aperta a tutti. Il cantiere è partito a marzo 2026 e la fine dei lavori è prevista entro il 2027.</p>
+</div>
+<div class="lg:col-span-2 bg-pearl border border-line overflow-hidden"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Edificio_di_Fastweb_in_Piazza_Adriano_Olivetti_a_Milano.jpg/960px-Edificio_di_Fastweb_in_Piazza_Adriano_Olivetti_a_Milano.jpg" alt="Piazza Olivetti con la sede di Fastweb" draggable="false" class="w-full h-auto block photo-protected" /></div>
+<div class="lg:col-span-3 border-l-2 border-line pl-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold mb-1">Ex Scalo di Porta Romana</div>
+<h4 class="font-bold text-sm text-ink mb-2">Il parco e lo studentato</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Il Villaggio Olimpico del 2026 è già una residenza per studenti. Intorno il piano prevede un grande parco centrale, case e uffici.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 pt-6 border-t border-line items-start">
+<div class="lg:col-span-4 border-l-2 border-line pl-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold mb-1">Università e Ricerca</div>
+<h4 class="font-bold text-sm text-ink mb-2">Studenti e domanda di case</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">La vicinanza alla Bocconi e il nuovo studentato nell’ex Villaggio Olimpico portano nella zona studenti, docenti e ricercatori: una domanda costante di loft e bilocali.</p>
+</div>
+<div class="lg:col-span-2 bg-pearl border border-line overflow-hidden"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bocconi_Grafton_Building_Milan.jpg/960px-Bocconi_Grafton_Building_Milan.jpg" alt="L'Università Bocconi" draggable="false" class="w-full h-auto block photo-protected" /></div>
+<div class="lg:col-span-3 border-l-2 border-line pl-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold mb-1">Rigenerazione Urbana</div>
+<h4 class="font-bold text-sm text-ink mb-2">Dal capannone alla casa</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">Il recupero di edifici produttivi e sottotetti rinnova la zona senza consumare nuovo suolo: è la stessa strada del progetto di Via Pizzi 17.</p>
+</div>
+<div class="lg:col-span-3 border-l-2 border-line pl-4">
+<div class="font-mono-tech text-[10px] uppercase text-brand font-semibold mb-1">Moda e Uffici</div>
+<h4 class="font-bold text-sm text-ink mb-2">Moncler e la torre A2A</h4>
+<p class="text-xs text-muted leading-relaxed text-justify">La sede milanese di Moncler riunisce più di 700 persone. La torre A2A, alta 145 metri, è quasi finita e segna il quartiere da lontano.</p>
+</div>
+</div>
+</div>
+<p class="text-[11px] text-muted">Foto di Milano da Wikimedia Commons: <a class="underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Milano_piazza_Duomo.jpg">Piazza del Duomo</a> (Arbalete, pubblico dominio); <a class="underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Fondazione_prada,_milano,_cortile_01.JPG">Fondazione Prada</a> (Sailko, CC BY 3.0); <a class="underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Porta_Romana_(Milano)_01.jpg">Porta Romana</a> (Van Loon, CC BY-SA 3.0); <a class="underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Milano_-_parco_Ravizza_-_01.jpg">Parco Ravizza</a> (Андрей Бобровский, CC BY 3.0); <a class="underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Edificio_di_Fastweb_in_Piazza_Adriano_Olivetti_a_Milano.jpg">Piazza Olivetti</a> (Marcuscalabresus, CC BY-SA 4.0); <a class="underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Bocconi_Grafton_Building_Milan.jpg">Università Bocconi</a> (Paolo Gamba, CC BY 2.0).</p>
+</div>
+</section>
+<section id="stato-attuale" class="scroll-mt-16 bg-pearl border-b border-line py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+<div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">03 / Rilievo dello Stato di Fatto — Via Pizzi 17, 20141 - Milano (Tavole 01–07)</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Situazione Attuale — Planimetrie Esistente</h2>
+<p class="text-sm text-muted mt-2 max-w-2xl">Le 7 tavole dello stabile prima dei lavori: la palazzina (5 livelli), poi il laboratorio nel cortile (2 livelli). Alterna tra <em>Piante dell'esistente</em> e <em>Piante senza tramezzi</em>.</p>
+</div>
+<div class="inline-flex border border-line bg-white p-1 shrink-0" role="group">
+<button id="btn-mode-esistente" onclick="setExistingMode('esistente')" class="px-4 py-2 text-xs sm:text-sm font-semibold transition-colors cursor-pointer bg-brand text-white whitespace-nowrap">Piante dell'esistente</button>
+<button id="btn-mode-senza-tramezzi" onclick="setExistingMode('senza_tramezzi')" class="px-4 py-2 text-xs sm:text-sm font-semibold transition-colors cursor-pointer text-ink hover:bg-pearl whitespace-nowrap">Piante senza tramezzi</button>
+</div>
+</div>
+<div id="existing-plans-grid" class="space-y-10"></div>
+</div>
+</section>
+<section id="progetto" class="scroll-mt-16 bg-white border-b border-line py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+<div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">04 / Proposta Progettuale di Riconversione (Tavole per Piano)</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">La Proposta Progettuale — Piante Arredate &amp; Tavole Tecniche</h2>
+<p class="text-sm text-muted mt-2 max-w-3xl">Un unico progetto per tutto lo stabile: prima i piani della palazzina (5 livelli), poi i loft nel cortile (3 livelli). Per ogni piano la pianta arredata e la tavola tecnica.</p>
+</div>
+</div>
+<div class="bento-card bg-white mb-10" id="stanze"><div class="p-6 sm:p-8 pb-4 sm:pb-5 border-b border-line"><div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Proposta progettuale · Dentro le case</div><h3 class="text-xl sm:text-2xl font-bold text-ink mb-2">Scegli una stanza</h3><p class="text-sm text-muted">Tocca un punto della pianta, poi trascina sull'immagine: il disegno diventa la casa.</p></div>
+<div class="bg-pearl border-b border-line p-3 sm:p-4 flex flex-wrap gap-1.5" id="tabs" role="group" aria-label="Casa"></div>
+<div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"><div class="pia lg:col-span-4" id="pia"></div><div class="lg:col-span-8"><div class="dis" id="dis"><img alt="" width="1600" height="900"><img class="su" alt="" width="1600" height="900"><input type="range" min="0" max="100" step=".5" value="60" aria-label="Quanto si vede dell'immagine finita"></div><p class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mt-2" id="nst" aria-live="polite"></p></div></div></div>
+<div class="bento-card bg-brand text-white p-5 sm:p-6 mb-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div><div class="font-mono-tech text-[11px] uppercase tracking-widest text-white/70 font-semibold mb-1">Un unico progetto · Palazzina e loft nel cortile</div><h3 class="text-xl sm:text-2xl font-bold">Proposta progettuale</h3><p class="text-sm text-white/85 mt-1 max-w-3xl">Recupero dell'intero stabile: 6 loft, 2 spazi su strada, 7 appartamenti e 3 attici. Per ogni piano la pianta arredata e la tavola tecnica, dal piano più basso.</p></div>
+<span id="project-total" class="font-mono-tech text-xs font-semibold px-3 py-1.5 bg-white text-brand whitespace-nowrap self-start md:self-center">-- planimetrie</span>
+</div>
+<div class="bento-card bg-pearl p-3 sm:p-4 mb-3 flex flex-col xl:flex-row xl:items-center justify-between gap-3">
+<div id="floor-filters" class="flex flex-wrap gap-1.5"></div>
+<div id="view-filters" class="inline-flex flex-wrap border border-line bg-white p-0.5 self-start xl:self-center"></div>
+</div>
+<div class="flex flex-wrap justify-between gap-2 text-xs text-muted mb-6"><span id="project-count">--</span><span>Clicca su una planimetria per aprirla a schermo intero</span></div>
+<div id="project-grid" class="space-y-10"></div>
+</div>
+</section>
+<section id="unita" class="hidden scroll-mt-16 bg-white border-b border-line py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mb-8">
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Proposta Progettuale · Planimetrie delle Unità</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Singole Unità Immobiliari</h2>
+<p class="text-sm text-muted mt-2 max-w-3xl">Per ogni unità la planimetria, i locali con le superfici, la S.C.V. e la S.U. Clicca sulla S.C.V. per vederne la composizione voce per voce. Le planimetrie sono ricavate dalla pianta arredata del piano, con la casa in evidenza.</p>
+</div>
+<div id="units-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+</div>
+</section>
+<section id="dati-metrature" class="scroll-mt-16 bg-pearl border-b border-line py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+<div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">05 / Stato di Fatto, Proposta Progettuale &amp; Disponibilità</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Dati & Metrature</h2>
+<button type="button" onclick="downloadTablesPdf()" class="mt-4 inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 cursor-pointer"><i data-lucide="file-down" class="w-4 h-4"></i><span>Scarica tutte le tabelle (PDF)</span><span class="font-normal text-white/80 text-xs" id="tablesPdfInfo">· 10 pagine · previa accettazione dell'accordo di riservatezza</span></button>
+</div>
+<div id="totali-confronto" class="scroll-mt-20">
+<div class="border-t-4 border-brand mt-6 mb-8"></div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">1 · Stato attuale e progetto</div>
+<h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink mb-5">Superfici totali</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="tot-cards"></div>
+<p class="text-xs text-muted mt-3 text-justify leading-relaxed" id="tot-note"></p>
+</div>
+<div id="dm-stato-di-fatto" class="scroll-mt-20">
+<div class="border-t-4 border-brand mt-14 mb-8"></div>
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">2 · Situazione attuale</div>
+<h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Stato di fatto</h3>
+<div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 mb-6 max-w-3xl leading-relaxed">Questa parte descrive lo stabile <strong>prima dei lavori</strong>: la palazzina con locali commerciali al piano terreno e appartamenti ai piani superiori, il laboratorio artigiano nel cortile con il deposito sotto il tetto. Prima il riepilogo delle superfici, poi il dettaglio dei locali piano per piano. La proposta progettuale segue più sotto; in fondo, la disponibilità delle unità.</div>
+</div>
+<div id="rilievo" class="scroll-mt-20 mb-6">
+<div class="bento-card bg-white overflow-hidden">
+<div class="p-4 sm:p-5 border-b border-line bg-white">
+<h3 class="font-bold text-base text-ink">Superfici per piano</h3>
+<p class="text-xs text-muted mt-1 text-justify">Superfici stimate dallo Studio CROTTI sulle planimetrie dello stato di fatto, secondo i criteri di calcolo del sito (S.C.V. e S.U., arrotondate al metro quadro locale per locale).</p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse tech-table font-mono-tech text-xs">
+<thead class="bg-pearl text-[11px] uppercase text-muted"><tr><th class="py-3 px-3">Piano</th><th class="py-3 px-3">Uso attuale</th><th class="py-3 px-3 text-right whitespace-nowrap">S.C.V.</th><th class="py-3 px-3 text-right whitespace-nowrap">S.U.</th></tr></thead>
+<tbody id="survey-body" class="text-ink"></tbody>
+<tfoot id="survey-foot" class="bg-brand-tint font-semibold text-ink"></tfoot>
+</table>
+</div>
+</div>
+<div id="dm-dettaglio-locali" class="scroll-mt-20 mt-10 mb-2"><h4 class="text-xl font-bold text-ink">Dettaglio dei locali piano per piano</h4><p class="text-sm text-muted mt-1">Per ogni piano: i singoli locali con altezza e superficie, e quali entrano nella superficie utile.</p></div>
+<div id="survey-floors" class="cols2 mt-4"></div>
+</div>
+<div id="riepilogo" class="scroll-mt-20">
+<div class="border-t-4 border-brand mt-14 mb-8"></div>
+<div class="mb-6">
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">3 · Proposta progettuale · Palazzina e loft nel cortile</div>
+<h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Progetto</h3>
+<p class="text-sm text-muted mt-2 max-w-3xl">Quadro sinottico della proposta progettuale per edificio e per singolo piano, con confronto diretto tra Superficie Commerciale Vendibile (S.C.V.) e Superficie Utile (S.U.). Prima la palazzina, poi i loft nel cortile.</p>
+<div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Un unico progetto per tutto lo stabile. <strong>Palazzina</strong>: 2 spazi su strada (7 e 8) e 2 box al piano terreno, 7 appartamenti (9 – 15) dal primo al terzo piano, 3 attici (16 – 18) nel sottotetto. <strong>Loft nel cortile</strong>: 6 loft (1 – 6) su piano terreno e soppalco, con un sottotetto a uso sgombero compreso nella S.C.V. al 35%.</div>
+</div>
+<h4 class="text-xl font-bold text-ink pb-3 mb-5 border-b-2 border-brand">Dati riassuntivi dell'intero stabile</h4>
+<div id="building-kpi-row" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6"></div>
+<div class="bento-card overflow-hidden mb-6">
+<div class="px-5 py-4 bg-brand-tint border-b border-line flex flex-col lg:flex-row lg:items-center justify-between gap-3 lg:gap-6">
+<div class="min-w-0 lg:flex-1">
+<h5 id="scv-title" class="font-bold text-base text-ink">Composizione della Superficie Commerciale Vendibile (S.C.V.) | Intero stabile</h5>
+<div class="text-xs text-muted mt-0.5">Superficie lorda di ogni componente × coefficiente di ragguaglio = superficie commerciale. Coefficienti indicativi — <button onclick="openInfoModal('scv')" class="text-brand font-semibold hover:underline cursor-pointer">vedi lo specchietto</button>.</div>
+</div>
+<div class="flex flex-wrap lg:flex-nowrap items-center gap-1.5 lg:shrink-0"><div id="scv-tabs" class="flex flex-wrap lg:flex-nowrap gap-1.5"></div><button onclick="openInfoModal('scv')" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold bg-ink text-white hover:bg-brand transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="table" class="w-3.5 h-3.5"></i><span>Specchietto coefficienti S.C.V.</span></button></div>
+</div>
+<div class="overflow-x-auto"><table class="w-full min-w-[720px] table-fixed text-left border-collapse"><colgroup><col style="width:24%"><col style="width:32%"><col style="width:15%"><col style="width:12%"><col style="width:17%"></colgroup>
+<thead><tr>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold">Componente</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold">Condizione</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold text-right whitespace-nowrap">Superficie lorda</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold text-center whitespace-nowrap">Coefficiente</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold text-right whitespace-nowrap">Superficie commerciale</th>
+</tr></thead>
+<tbody id="scv-body"></tbody>
+<tfoot id="scv-foot"></tfoot>
+</table></div>
+</div>
+<div class="bento-card overflow-hidden mb-6">
+<div class="px-5 py-4 bg-brand-tint border-b border-line flex flex-col lg:flex-row lg:items-center justify-between gap-3 lg:gap-6">
+<div class="min-w-0 lg:flex-1">
+<h5 id="slp-title" class="font-bold text-base text-ink">Composizione della Superficie Utile (S.U.) | Intero stabile</h5>
+<div class="text-xs text-muted mt-0.5">Superficie netta di pavimento dei locali. Per sapere cosa entra e cosa no <button onclick="openInfoModal('slp')" class="text-brand font-semibold hover:underline cursor-pointer">vedi lo specchietto</button>.</div>
+</div>
+<div class="flex flex-wrap lg:flex-nowrap items-center gap-1.5 lg:shrink-0"><div id="slp-tabs" class="flex flex-wrap lg:flex-nowrap gap-1.5"></div><button onclick="openInfoModal('slp')" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold bg-ink text-white hover:bg-brand transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="table" class="w-3.5 h-3.5"></i><span>Specchietto S.U.</span></button></div>
+</div>
+<div class="overflow-x-auto"><table class="w-full min-w-[720px] table-fixed text-left border-collapse"><colgroup><col style="width:24%"><col style="width:32%"><col style="width:15%"><col style="width:12%"><col style="width:17%"></colgroup>
+<thead><tr>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold">Componente</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold">Condizione</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold text-right whitespace-nowrap">Superficie netta</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold text-center whitespace-nowrap">Coefficiente</th>
+<th class="py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold text-right whitespace-nowrap">Superficie utile</th>
+</tr></thead>
+<tbody id="slp-body"></tbody>
+<tfoot id="slp-foot"></tfoot>
+</table></div>
+</div>
+<div id="building-summary-groups" class="space-y-6"></div>
+<h4 class="text-xl font-bold text-ink pb-3 mb-5 mt-12 border-b-2 border-brand">Dati nel dettaglio</h4>
+<div class="bento-card bg-brand-tint p-3 mb-6"><div id="summary-pills" class="flex flex-wrap gap-1.5"></div></div>
+<div id="summary-groups" class="space-y-6"></div>
+</div>
+<div class="border-t-4 border-brand mt-14 mb-8 sep-cap"></div>
+<div id="dm-disponibilita" class="scroll-mt-20 pt-2"><h4 class="text-xl font-bold text-ink">Disponibilità — unità in vendita</h4></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<div class="lg:col-span-7 bento-card bg-white p-6 sm:p-8 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+<div><div class="font-mono-tech text-[11px] uppercase text-brand font-semibold mb-1">Dati Commerciali</div><h3 class="text-2xl font-bold text-ink whitespace-nowrap">Unità disponibili</h3></div>
+<button onclick="downloadDisponibilitaCsv()" class="inline-flex items-center gap-1.5 bg-brand hover:bg-brand-hover text-white text-xs font-semibold px-3.5 py-2 transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="download" class="w-3.5 h-3.5"></i><span>Scarica Tabella CSV</span></button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse tech-table font-mono-tech text-xs">
+<thead class="bg-pearl text-[10px] uppercase text-muted"><tr><th class="py-2.5 px-3  whitespace-nowrap">Unità</th><th class="py-2.5 px-3  whitespace-nowrap">Edificio e piano</th><th class="py-2.5 px-3 text-right whitespace-nowrap">Numero</th><th class="py-2.5 px-3 text-right whitespace-nowrap">S.C.V.</th><th class="py-2.5 px-3 text-right whitespace-nowrap">S.U.</th><th class="py-2.5 px-3 text-right text-brand whitespace-nowrap">Stato</th></tr></thead>
+<tbody id="disp-body">
+<tr><td class="py-3 px-3 font-sans font-semibold text-ink whitespace-nowrap">Loft 1 – 6</td><td class="py-3 px-3 whitespace-nowrap">Loft nel cortile</td><td class="py-3 px-3 whitespace-nowrap text-right">6</td><td class="py-3 px-3 whitespace-nowrap text-right">292 mq</td><td class="py-3 px-3 whitespace-nowrap text-right">222 mq</td><td class="py-3 px-3 whitespace-nowrap text-right font-semibold text-brand">Disponibili</td></tr>
+<tr><td class="py-3 px-3 font-sans font-semibold text-ink whitespace-nowrap">Spazi 7 – 8</td><td class="py-3 px-3 whitespace-nowrap">Palazzina, piano terreno</td><td class="py-3 px-3 whitespace-nowrap text-right">2</td><td class="py-3 px-3 whitespace-nowrap text-right">182 mq</td><td class="py-3 px-3 whitespace-nowrap text-right">144 mq</td><td class="py-3 px-3 whitespace-nowrap text-right font-semibold text-brand">Disponibili</td></tr>
+<tr><td class="py-3 px-3 font-sans font-semibold text-ink whitespace-nowrap">Appartamenti 9 – 15</td><td class="py-3 px-3 whitespace-nowrap">Palazzina, piani 1° – 3°</td><td class="py-3 px-3 whitespace-nowrap text-right">7</td><td class="py-3 px-3 whitespace-nowrap text-right">698 mq</td><td class="py-3 px-3 whitespace-nowrap text-right">512 mq</td><td class="py-3 px-3 whitespace-nowrap text-right font-semibold text-brand">Disponibili</td></tr>
+<tr><td class="py-3 px-3 font-sans font-semibold text-ink whitespace-nowrap">Attici 16 – 18</td><td class="py-3 px-3 whitespace-nowrap">Palazzina, sottotetto</td><td class="py-3 px-3 whitespace-nowrap text-right">3</td><td class="py-3 px-3 whitespace-nowrap text-right">180 mq</td><td class="py-3 px-3 whitespace-nowrap text-right">134 mq</td><td class="py-3 px-3 whitespace-nowrap text-right font-semibold text-brand">Disponibili</td></tr>
+<tr><td class="py-3 px-3 font-sans font-semibold text-ink whitespace-nowrap">Box B 1 e B 2</td><td class="py-3 px-3 whitespace-nowrap">Palazzina, piano terreno</td><td class="py-3 px-3 whitespace-nowrap text-right">2</td><td class="py-3 px-3 whitespace-nowrap text-right">20 mq</td><td class="py-3 px-3 whitespace-nowrap text-right">-</td><td class="py-3 px-3 whitespace-nowrap text-right font-semibold text-brand">Disponibili</td></tr>
+</tbody>
+<tfoot class="bg-brand-tint font-semibold"><tr><td class="py-2.5 px-3 whitespace-nowrap" colspan="2">Totale</td><td class="py-2.5 px-3 text-right whitespace-nowrap">20</td><td class="py-2.5 px-3 text-right whitespace-nowrap">1.372 mq</td><td class="py-2.5 px-3 text-right whitespace-nowrap">1.012 mq</td><td class="py-2.5 px-3 text-right text-brand whitespace-nowrap"></td></tr></tfoot>
+</table>
+</div>
+</div>
+<p class="text-xs text-muted mt-4 pt-3 border-t border-line text-justify">Tutte le unità si consegnano libere. Prezzi e tempi di consegna si richiedono all'Agenzia Immobiliare.</p>
+</div>
+<div class="lg:col-span-5 bento-card bg-white p-3">
+<div class="justified-row flex flex-col sm:flex-row gap-3 items-start"><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_21_PRIMA LABORATORIO INTERNO.jpg" alt="Il laboratorio prima dei lavori" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div><div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="images/1_FOTO_22_PRIMA SOTTOTETTO.jpg" alt="Il deposito sotto il tetto prima dei lavori" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div></div>
+<div class="pt-2.5 flex items-center justify-between font-mono-tech text-[11px] uppercase tracking-wider text-muted"><span>IL LABORATORIO</span><span>IL DEPOSITO SOTTO IL TETTO</span></div>
+</div>
+</div>
+</div>
+</section>
+<section id="contatti" class="scroll-mt-16 bg-white py-10 sm:py-12 lg:py-14">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mb-6">
+<div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-1.5">06 / Riferimenti Operativi</div>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Contatti Diretti</h2>
+<p class="text-[13px] sm:text-sm text-muted mt-1.5 max-w-2xl">Referenti dedicati per trattative commerciali e visite allo stabile di Via Pizzi 17, 20141 - Milano, oppure per approfondimenti progettuali e varianti distributive.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="bento-card p-5 sm:p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-4 border-b border-line pb-4 mb-5">
+<div>
+<span class="font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-brand text-white font-semibold inline-block sm:whitespace-nowrap">Vendita</span>
+<h3 class="text-xl font-bold text-ink mt-2.5">Agenzia Immobiliare</h3>
+<p class="text-xs text-muted mt-0.5">Prezzi, disponibilità delle unità o dello stabile intero, visite</p>
+</div>
+<div class="w-12 h-12 border border-line bg-pearl flex items-center justify-center text-brand shrink-0"><i data-lucide="building-2" class="w-6 h-6"></i></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-5 text-sm">
+<div class="p-3 border border-line bg-pearl/50"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Sede Agenzia</div><span class="font-mono-tech text-xs sm:text-[13px] font-semibold text-ink">Via Esempio 1, 20100 - Milano</span></div>
+<div class="p-3 border border-line bg-pearl/50"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Orari</div><span class="font-mono-tech text-xs sm:text-[13px] font-semibold text-ink">Su appuntamento</span></div>
+<div class="p-3 border border-line"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Telefono Diretto</div><span class="font-mono-tech text-xs sm:text-[13px] font-semibold text-brand whitespace-nowrap">+39 02 0000 0000</span></div>
+<div class="p-3 border border-line"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Email Commerciale</div><a href="mailto:bragacrotti@gmail.com" target="_blank" rel="noopener" class="font-mono-tech text-xs sm:text-[13px] font-semibold text-ink hover:text-brand whitespace-nowrap">bragacrotti@gmail.com</a></div>
+</div>
+</div>
+<div class="pt-3.5 border-t border-line flex flex-col sm:flex-row gap-3">
+<button onclick="openDossierModal('commerciale')" class="flex-1 inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-5 py-2.5 transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="calendar" class="w-4 h-4"></i><span>Prenota Visita / Richiedi Listino</span></button>
+</div>
+</div>
+<div class="bento-card p-5 sm:p-6 flex flex-col justify-between bg-pearl/30">
+<div>
+<div class="flex items-center justify-between gap-4 border-b border-line pb-4 mb-5">
+<div>
+<span class="font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-ink text-white font-semibold inline-block sm:whitespace-nowrap">Progettazione & Direzione Lavori</span>
+<h3 class="text-xl font-bold text-ink mt-2.5">Studio CROTTI</h3>
+<p class="text-xs text-muted mt-0.5">Capitolato tecnico, varianti planimetriche, recupero sottotetto, DWG</p>
+</div>
+<div class="w-12 h-12 border border-line bg-white flex items-center justify-center text-ink shrink-0"><i data-lucide="ruler" class="w-6 h-6"></i></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-5 text-sm">
+<div class="p-3 border border-line bg-white"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Sede Studio & Comunicazioni Tecniche</div><a href="https://maps.google.com/maps?t=k&q=Corso+Duca+degli+Abruzzi+27,+10129+Torino&z=18" target="_blank" rel="noopener noreferrer" class="font-mono-tech text-xs sm:text-[13px] font-semibold text-ink hover:text-brand hover:underline inline-flex items-center gap-1">Corso Duca degli Abruzzi 27, 10129 - Torino ↗︎</a></div>
+<div class="p-3 border border-line bg-white"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Oggetto Intervento</div><a href="https://maps.google.com/maps?t=k&q=Via+Pizzi+17,+20141+Milano+MI&z=19" target="_blank" rel="noopener noreferrer" class="font-mono-tech text-xs sm:text-[13px] font-semibold text-ink hover:text-brand hover:underline inline-flex items-center gap-1">Via Pizzi 17, 20141 - Milano ↗︎</a></div>
+<div class="p-3 border border-line bg-white"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Telefono Diretto</div><a href="tel:+393493416640" class="font-mono-tech text-xs sm:text-[13px] font-semibold text-brand hover:underline whitespace-nowrap">+39 349 3416640</a></div>
+<div class="p-3 border border-line bg-white"><div class="font-mono-tech text-[10px] uppercase text-muted mb-0.5">Email Studio</div><a href="mailto:bragacrotti@gmail.com" target="_blank" rel="noopener" class="font-mono-tech text-xs sm:text-[13px] font-semibold text-ink hover:text-brand whitespace-nowrap">bragacrotti@gmail.com</a></div>
+</div>
+</div>
+<div class="pt-3.5 border-t border-line">
+<button onclick="openDossierModal('tecnico')" class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-pearl text-ink border border-ink text-sm font-semibold px-5 py-2.5 transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="layers" class="w-4 h-4 text-brand"></i><span>Richiedi Capitolato &amp; Informazioni tecniche</span></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-ink text-white border-t border-line py-7">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+<div class="space-y-1">
+<div class="font-bold text-sm tracking-tight">
+MILANO —
+<a href="https://maps.google.com/maps?t=k&q=Via+Pizzi+17,+20141+Milano+MI&z=19" target="_blank" rel="noopener noreferrer" class="font-mono-tech text-xs font-semibold hover:underline whitespace-nowrap">VIA PIZZI 17, 20141 - MILANO ↗︎</a>
+</div>
+<div class="font-mono-tech text-[11px] text-slate-400 space-y-0.5">
+<div class="sm:whitespace-nowrap">Vendita: Agenzia Immobiliare — Via Esempio 1, 20100 - Milano</div>
+<div class="sm:whitespace-nowrap">Progetto: Studio CROTTI — <a href="https://maps.google.com/maps?t=k&q=Corso+Duca+degli+Abruzzi+27,+10129+Torino&z=18" target="_blank" rel="noopener noreferrer" class="hover:text-white underline whitespace-nowrap">Corso Duca degli Abruzzi 27, 10129 - Torino ↗︎</a></div>
+</div>
+</div>
+<div class="font-mono-tech text-[11px] text-slate-400 2xl:whitespace-nowrap">18 unità di progetto · Via Pizzi 17, 20141 - Milano</div>
+</div>
+</footer>
+<div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-ink/95 backdrop-blur-sm flex flex-col" role="dialog" aria-modal="true" aria-label="Planimetria a schermo intero">
+<div class="bg-ink border-b border-slate-700 px-3 sm:px-5 py-2 flex flex-wrap items-center justify-between gap-2 text-white shrink-0">
+<div class="flex items-center gap-2.5 min-w-0">
+<span id="lb-badge" class="font-mono-tech text-[11px] px-2 py-0.5 bg-brand text-white font-semibold shrink-0">TAVOLA</span>
+<h3 id="lb-title" class="text-xs sm:text-sm font-bold truncate">Planimetria</h3>
+<span id="lb-subtitle" class="hidden md:inline font-mono-tech text-[11px] text-slate-400 truncate">· Dettaglio</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 shrink-0">
+<div id="lb-view-toggle" class="hidden inline-flex border border-slate-600 bg-slate-800 p-0.5">
+<button onclick="setLightboxUnitView('arredata')" id="lb-btn-arredate" class="px-2.5 py-1 text-xs font-semibold cursor-pointer">Arredata</button>
+<button onclick="setLightboxUnitView('tecnica')" id="lb-btn-tecniche" class="px-2.5 py-1 text-xs font-semibold cursor-pointer">Tavola Tecnica</button>
+</div>
+<div class="lb-zoom" role="group" aria-label="Zoom"><button type="button" id="lb-zoom-out" aria-label="Riduci">−</button><span id="lb-zoom-level" class="font-mono-tech text-xs px-2 min-w-[56px] text-center">Adatta</span><button type="button" id="lb-zoom-in" aria-label="Ingrandisci">+</button><button type="button" id="lb-zoom-fit" class="lb-fit">Adatta</button></div>
+<button id="lb-download-btn" onclick="downloadActiveLightboxAsset()" class="inline-flex items-center gap-1.5 bg-brand hover:bg-brand-hover text-white text-xs font-semibold px-3 py-1.5 cursor-pointer"><i data-lucide="download" class="w-4 h-4"></i><span class="hidden sm:inline">Scarica Planimetria</span></button>
+<button onclick="closeLightbox()" class="p-1.5 border border-slate-600 hover:bg-slate-700 text-white cursor-pointer" aria-label="Chiudi"><i data-lucide="x" class="w-4 h-4"></i></button>
+</div>
+</div>
+<div class="relative flex-1 min-h-0 flex flex-col">
+<div id="lb-viewport" class="lb-stage"><img id="lb-img" alt="" draggable="false" /><div id="lb-missing" class="hidden w-full"></div></div>
+<button type="button" id="lb-prev" class="lb-nav prev" aria-label="Precedente"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+<button type="button" id="lb-next" class="lb-nav next" aria-label="Successiva"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+</div>
+</div>
+<div id="coeffModal" class="fixed inset-0 z-50 hidden bg-ink/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6" onclick="if(event.target===this) closeInfoModal()">
+<div class="bg-white w-full max-w-3xl max-h-[92vh] flex flex-col border border-line shadow-2xl">
+<div class="px-5 py-4 border-b border-line flex items-start justify-between gap-4">
+<div>
+<div id="info-kicker" class="font-mono-tech text-[11px] uppercase tracking-widest text-brand font-semibold">Superficie Commerciale Vendibile</div>
+<h3 id="info-title" class="text-lg sm:text-xl font-bold text-ink mt-0.5">Specchietto coefficienti S.C.V. <span class="font-normal text-muted text-base">(valori indicativi)</span></h3>
+</div>
+<button onclick="closeInfoModal()" class="p-2 border border-line hover:bg-pearl cursor-pointer shrink-0" aria-label="Chiudi"><i data-lucide="x" class="w-4 h-4"></i></button>
+</div>
+<div class="overflow-auto flex-1">
+<div id="info-guide-top" class="guide px-5 pt-4 pb-3"></div>
+<table id="coeff-table" class="w-full text-left border-collapse">
+<thead id="info-head" class="bg-pearl sticky top-0"></thead>
+<tbody id="coeff-body"></tbody>
+</table>
+<div id="info-guide" class="guide px-5 pt-4 pb-5"></div>
+</div>
+<div class="px-5 py-4 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<p id="info-foot" class="text-[11px] text-muted">S.C.V. = somma delle superfici lorde di ogni componente moltiplicate per il rispettivo coefficiente.</p>
+<div class="flex gap-2 shrink-0">
+<button onclick="downloadInfoCsv()" class="inline-flex items-center gap-1.5 bg-white hover:bg-pearl text-ink border border-ink text-xs font-semibold px-3.5 py-2 cursor-pointer whitespace-nowrap"><i data-lucide="file-spreadsheet" class="w-3.5 h-3.5 text-brand"></i><span>Scarica CSV</span></button>
+<button onclick="downloadInfoPdf()" class="inline-flex items-center gap-1.5 bg-brand hover:bg-brand-hover text-white text-xs font-semibold px-3.5 py-2 cursor-pointer whitespace-nowrap"><i data-lucide="download" class="w-3.5 h-3.5"></i><span>Scarica PDF</span></button>
+</div>
+</div>
+</div>
+</div>
+<div id="ndaModal" class="fixed inset-0 z-[60] hidden bg-ink/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-6" onclick="if(event.target===this) closeNdaModal()">
+<div class="bg-white w-full max-w-3xl max-h-[96vh] flex flex-col border border-line shadow-2xl">
+<div class="px-5 py-4 border-b border-line flex items-start justify-between gap-4">
+<div>
+<div class="font-mono-tech text-[11px] uppercase tracking-widest text-brand font-semibold">Prima del download</div>
+<h3 class="text-lg sm:text-xl font-bold text-ink mt-0.5">Accordo di Riservatezza e Non Divulgazione</h3>
+<p id="ndaIntro" class="text-xs text-muted mt-1">Per scaricare i documenti di Milano, Via Pizzi 17 compila i tuoi dati e accetta l'accordo di riservatezza spuntando la casella. Basta farlo una volta: dopo potrai scaricare tutti i contenuti.</p>
+</div>
+<button onclick="closeNdaModal()" class="p-2 border border-line hover:bg-pearl cursor-pointer shrink-0" aria-label="Chiudi"><i data-lucide="x" class="w-4 h-4"></i></button>
+</div>
+<form id="ndaForm" class="overflow-y-auto flex-1 px-5 py-4 space-y-5" onsubmit="submitNda(event)" novalidate>
+<div id="ndaStep2" class="hidden"></div>
+<div id="ndaStep1" class="space-y-5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="block"><span class="text-xs font-semibold text-ink">Nome e cognome</span><input name="nome" required class="mt-1 w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" autocomplete="name"></label>
+<div class="block"><label><span id="cfLabel" class="text-xs font-semibold text-ink">Codice fiscale o Partita IVA</span><input name="cf" id="ndaCf" required autocomplete="off" spellcheck="false" oninput="cfLive()" onblur="cfLive(true)" class="mt-1 w-full border border-line px-3 py-2 text-sm uppercase focus:outline-none focus:border-brand"></label><p id="cfMsg" class="text-[11px] mt-1 hidden"></p><label class="flex items-center gap-1.5 text-[11px] text-muted mt-1 cursor-pointer"><input type="checkbox" id="ndaEstero" onchange="cfLive(true)" class="accent-[#1B4332]">Soggetto estero (senza codice fiscale italiano)</label></div>
+<label class="block"><span class="text-xs font-semibold text-ink">Società / Ente <span class="font-normal text-muted">(facoltativo)</span></span><input name="societa" class="mt-1 w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" autocomplete="organization"></label>
+<label class="block"><span class="text-xs font-semibold text-ink">Ruolo <span class="font-normal text-muted">(facoltativo)</span></span><input name="ruolo" class="mt-1 w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" autocomplete="organization-title"></label>
+<label class="block"><span class="text-xs font-semibold text-ink">Email</span><input name="email" type="email" required class="mt-1 w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" autocomplete="email"></label>
+<label class="block"><span class="text-xs font-semibold text-ink">Telefono <span class="font-normal text-muted">(facoltativo)</span></span><input name="telefono" type="tel" class="mt-1 w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" autocomplete="tel"></label>
+</div>
+<div class="space-y-2.5 border border-brand/30 bg-brand-tint p-4">
+<label class="flex items-start gap-2.5 text-sm text-ink cursor-pointer"><input type="checkbox" name="accetto" required class="mt-0.5 w-4 h-4 shrink-0 accent-[#1B4332]"><span>Dichiaro di aver letto e di accettare, sottoscrivendolo, l'<strong>Accordo di Riservatezza e Non Divulgazione</strong>* relativo a Milano, Via Pizzi 17.</span></label>
+<label class="flex items-start gap-2.5 text-sm text-ink cursor-pointer"><input type="checkbox" name="privacy" required class="mt-0.5 w-4 h-4 shrink-0 accent-[#1B4332]"><span>Acconsento al trattamento dei miei dati personali per la gestione di questa richiesta (Reg. UE 2016/679).</span></label>
+</div>
+</div>
+<p id="ndaError" class="hidden text-sm font-semibold text-red-700"></p>
+<div id="ndaFull" class="border-t border-line pt-4">
+<div class="text-xs font-semibold text-ink mb-2">* Testo dell'Accordo di Riservatezza e Non Divulgazione</div>
+<div id="ndaText" class="text-[11.5px] leading-relaxed text-muted space-y-2 text-left sm:text-justify"></div>
+</div>
+</form>
+<div class="px-5 py-4 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<p id="ndaFootNote" class="text-[11px] text-muted">Tutti i campi sono obbligatori, salvo quelli indicati come facoltativi. <button type="button" onclick="document.getElementById('ndaFull').scrollIntoView({behavior:'smooth'})" class="text-brand font-semibold hover:underline cursor-pointer">Leggi l'accordo*</button></p>
+<button type="submit" form="ndaForm" id="ndaSubmit" class="disabled:opacity-60 disabled:cursor-wait inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-5 py-2.5 cursor-pointer whitespace-nowrap"><i data-lucide="check-square" class="w-4 h-4"></i><span id="ndaSubmitLabel">Accetta e scarica</span></button>
+</div>
+</div>
+</div>
+<div id="dossierModal" class="fixed inset-0 z-50 hidden bg-ink/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+<div class="bg-white border border-line w-full max-w-lg max-h-[94vh] overflow-y-auto p-6 sm:p-8 relative">
+<button onclick="closeDossierModal()" class="absolute top-4 right-4 p-1.5 border border-line hover:bg-pearl cursor-pointer" aria-label="Chiudi"><i data-lucide="x" class="w-4 h-4"></i></button>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-3 pr-8">Via Pizzi 17, 20141 - Milano</div>
+<h3 class="text-xl font-bold text-ink mb-2">Richiedi Dossier Completo & Info</h3>
+<p class="text-sm text-muted mb-6">Vendita a cura di <strong>Agenzia Immobiliare</strong> (bragacrotti@gmail.com · +39 02 0000 0000); progettazione a cura dello <strong>Studio CROTTI</strong> (bragacrotti@gmail.com · +39 349 3416640).</p>
+<button type="button" onclick="downloadDossierPdf()" class="w-full mb-6 inline-flex items-center justify-between gap-3 bg-brand hover:bg-brand-hover text-white px-4 py-3 transition-colors cursor-pointer text-left">
+<span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">44 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
+<i data-lucide="arrow-down-to-line" class="w-4 h-4 shrink-0"></i>
+</button>
+<div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-3">Oppure richiedi informazioni</div>
+<form id="dossierForm" onsubmit="handleDossierSubmit(event)" class="space-y-4" novalidate>
+<p class="text-sm text-muted">Compila il modulo per ricevere disponibilità, listino e planimetrie di interesse. Si apre un'email già compilata per l'Agenzia Immobiliare (informazioni commerciali) o per lo Studio CROTTI (informazioni tecniche): basta premere Invia.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Nome *</label><input name="nome" type="text" required placeholder="Mario" autocomplete="given-name" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Cognome *</label><input name="cognome" type="text" required placeholder="Rossi" autocomplete="family-name" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Email *</label><input name="email" type="email" required placeholder="nome@esempio.it" autocomplete="email" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Telefono</label><input name="telefono" type="tel" placeholder="+39 333 ..." autocomplete="tel" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Codice fiscale o Partita IVA *</label><input name="cf" id="dfCf" required autocomplete="off" spellcheck="false" oninput="dfCfLive()" onblur="dfCfLive(true)" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand uppercase" /><p id="dfCfMsg" class="text-[11px] mt-1 hidden"></p><label class="flex items-center gap-1.5 text-[11px] text-muted mt-1 cursor-pointer"><input type="checkbox" id="dfEstero" onchange="dfCfLive(true)" class="accent-[#1B4332]">Soggetto estero (senza codice fiscale italiano)</label></div>
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Società / Ente <span class="normal-case font-sans text-[11px] text-muted">(facoltativo)</span></label><input name="societa" autocomplete="organization" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
+</div>
+<div>
+<span class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Invia la richiesta a *</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="df-dest flex items-start gap-2.5 border border-line p-3 cursor-pointer has-[:checked]:border-brand has-[:checked]:bg-brand-tint"><input type="radio" name="destinatario" value="agenzia" checked class="mt-1 accent-[#1B4332]"><span><span class="block text-sm font-bold text-ink">Agenzia Immobiliare</span><span class="block text-[11px] text-brand font-semibold">Informazioni commerciali</span></span></label>
+<label class="df-dest flex items-start gap-2.5 border border-line p-3 cursor-pointer has-[:checked]:border-brand has-[:checked]:bg-brand-tint"><input type="radio" name="destinatario" value="crotti" class="mt-1 accent-[#1B4332]"><span><span class="block text-sm font-bold text-ink">Studio CROTTI</span><span class="block text-[11px] text-brand font-semibold">Informazioni tecniche</span></span></label>
+</div>
+</div>
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Tipologia di interesse</label><select name="interesse" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand bg-white">
+<option>Acquisto prima casa / uso abitativo</option><option>Investimento / messa a reddito</option><option>Intero piano, edificio o operazione su più unità</option><option>Appuntamento tecnico / visita in loco</option>
+</select></div>
+<div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Unità preferite o messaggio</label><textarea name="note" rows="3" placeholder="Es. un piano o un edificio specifico, richiesta listino..." class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand"></textarea></div>
+<div id="dfNda" class="border border-brand/30 bg-brand-tint p-4 space-y-3">
+<div class="text-sm font-bold text-brand">Accordo di Riservatezza e Non Divulgazione</div>
+<div id="dfNdaText" tabindex="0" aria-label="Testo dell'Accordo di Riservatezza e Non Divulgazione" class="bg-white border border-line p-3 max-h-48 overflow-y-auto text-[11.5px] text-muted space-y-2 leading-relaxed text-left sm:text-justify"></div>
+<label class="flex items-start gap-2 text-[13px] text-ink cursor-pointer"><input type="checkbox" name="accetto" id="dfAccetto" class="mt-0.5 w-4 h-4 shrink-0 accent-[#1B4332]"><span>Dichiaro di aver preso visione e di accettare, sottoscrivendolo, l'<strong>Accordo di Riservatezza e Non Divulgazione</strong> relativo a Milano, Via Pizzi 17.</span></label>
+<label class="flex items-start gap-2 text-[13px] text-ink cursor-pointer"><input type="checkbox" name="privacy" id="dfPrivacy" class="mt-0.5 w-4 h-4 shrink-0 accent-[#1B4332]"><span>Acconsento al trattamento dei miei dati personali per la gestione di questa richiesta (Reg. UE 2016/679).</span></label>
+</div>
+<p id="dfError" class="hidden text-sm font-semibold text-red-700"></p>
+<button type="submit" id="dfSubmit" class="w-full bg-brand hover:bg-brand-hover disabled:opacity-60 text-white font-semibold text-sm py-3 transition-colors cursor-pointer">Invia richiesta</button>
+<p class="text-[11px] text-muted text-center">Oppure scrivi direttamente all'<a href="mailto:bragacrotti@gmail.com?subject=Milano%20-%20Via%20Pizzi%2017%20-%20Informazioni%20commerciali" target="_blank" rel="noopener" class="text-brand font-semibold hover:underline">Agenzia Immobiliare</a> o allo <a href="mailto:bragacrotti@gmail.com?subject=Milano%20-%20Via%20Pizzi%2017%20-%20Informazioni%20tecniche" target="_blank" rel="noopener" class="text-brand font-semibold hover:underline">Studio CROTTI</a>.</p>
+</form>
+<div id="dossierSuccess" class="hidden py-6 text-center">
+<div class="w-12 h-12 bg-brand-tint text-brand border border-brand/30 flex items-center justify-center mx-auto mb-3"><i data-lucide="check" class="w-6 h-6"></i></div>
+<h4 id="dfOkTitle" class="font-bold text-lg text-ink mb-1">Richiesta inviata</h4>
+<p id="dfOkText" class="text-sm text-muted mb-4"></p>
+<button onclick="closeDossierModal()" class="px-5 py-2 border border-ink text-sm font-semibold hover:bg-pearl cursor-pointer">Chiudi</button>
+</div>
+</div>
+</div>
+<script src="icone.js"></script>
+<script src="dati.js"></script>
+<script src="sito.js"></script>
+<script src="modello.js"></script>
+<script src="motore3d.js"></script>
+</body>
+</html>
