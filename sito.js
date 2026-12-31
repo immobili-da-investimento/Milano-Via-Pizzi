@@ -1012,3 +1012,14 @@ ra.addEventListener('input', () => { giro++; mette(+ra.value); });
 new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { visto = true; o.disconnect(); anima(); } }, { threshold: .4 }).observe(dis);
 casa(0);
 })();
+(function () {
+const f = document.getElementById('fac'), r = f.querySelector('input'), t = [...document.querySelectorAll('#fac-tasti button')], fermo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let giro = 0;
+const metti = v => { r.value = v; f.style.setProperty('--a', Math.min(100, v) + '%'); f.style.setProperty('--b', Math.max(0, v - 100) + '%'); t.forEach(b => b.setAttribute('aria-pressed', Math.abs(b.dataset.v - v) < 50)); };
+const vai = (v, ms) => new Promise(ok => { const q = ++giro, a = +r.value, t0 = performance.now(); if (fermo) { metti(v); return ok(true); } const s = n => { if (q !== giro) return ok(false); const u = Math.min(1, Math.max(0, (n - t0) / ms)); metti(a + (v - a) * u * u * (3 - 2 * u)); u < 1 ? requestAnimationFrame(s) : ok(true); }; requestAnimationFrame(s); });
+const attesa = ms => { const q = giro; return new Promise(ok => setTimeout(() => ok(q === giro), ms)); };
+r.addEventListener('input', () => { giro++; metti(+r.value); });
+t.forEach(b => b.addEventListener('click', () => { setHeroMedia('photo'); vai(+b.dataset.v, 1100); }));
+metti(100);
+if (!fermo) Promise.all([...f.querySelectorAll('img')].map(i => i.decode())).then(async () => { if (giro) return; metti(0); if (await attesa(900) && await vai(100, 2600) && await attesa(1600) && await vai(200, 2600) && await attesa(2200)) vai(100, 1800); }, () => {});
+})();

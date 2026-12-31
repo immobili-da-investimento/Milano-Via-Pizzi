@@ -87,7 +87,7 @@ Il sottotetto della palazzina diventa abitabile con <strong class="text-ink">3 a
 <div class="lg:col-span-6 bg-white flex flex-col justify-between">
 <div class="relative flex-1 bg-white flex items-center justify-center">
 <div id="hero-view-photo" class="w-full relative">
-<img src="images/1_FOTO_01_VIA PIZZI.jpg" alt="La palazzina di Via Pizzi 17, 20141 - Milano" class="w-full h-auto block photo-protected" draggable="false" oncontextmenu="return false;" />
+<div class="fac" id="fac"><img src="images/facciata_disegno.png" width="1600" height="1200" alt="La palazzina di Via Pizzi 17: disegno"><img class="f1" src="images/1_FOTO_01_VIA PIZZI.jpg" width="1600" height="1200" alt="La palazzina di Via Pizzi 17: render"><img class="f2" src="images/facciata_foto.jpg" width="1600" height="1200" alt="La palazzina di Via Pizzi 17: foto prima dei lavori"><input type="range" min="0" max="200" step=".5" value="100" aria-label="Dal disegno al render alla foto"></div>
 <div class="absolute top-3 left-3 bg-white/95 border border-line px-3 py-1.5 font-mono-tech text-[11px] uppercase tracking-wider text-ink whitespace-nowrap">VIA PIZZI 17, 20141 - MILANO</div>
 </div>
 <div id="hero-view-sv" class="hidden w-full h-full flex flex-col">
@@ -100,10 +100,11 @@ Il sottotetto della palazzina diventa abitabile con <strong class="text-ink">3 a
 </div>
 <div class="bg-white border-t border-line px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
 <div class="inline-flex border border-line bg-pearl p-0.5">
-<button id="hero-tab-photo" onclick="setHeroMedia('photo')" class="px-3 py-1.5 text-xs font-semibold bg-brand text-white cursor-pointer">Foto Facciata</button>
+<button id="hero-tab-photo" onclick="setHeroMedia('photo')" class="px-3 py-1.5 text-xs font-semibold bg-brand text-white cursor-pointer">Facciata</button>
 <button id="hero-tab-sv" onclick="setHeroMedia('sv')" class="px-3 py-1.5 text-xs font-semibold text-ink hover:bg-white cursor-pointer">Street View</button>
 <button id="hero-tab-map" onclick="setHeroMedia('map')" class="px-3 py-1.5 text-xs font-semibold text-ink hover:bg-white cursor-pointer">Mappa Satellitare</button>
 </div>
+<div class="inline-flex border border-line bg-pearl p-0.5" id="fac-tasti" role="group" aria-label="Aspetto della facciata"><button type="button" data-v="0" class="px-3 py-1.5 text-xs font-semibold cursor-pointer">Disegno</button><button type="button" data-v="100" class="px-3 py-1.5 text-xs font-semibold cursor-pointer">Render</button><button type="button" data-v="200" class="px-3 py-1.5 text-xs font-semibold cursor-pointer whitespace-nowrap">Foto prima dei lavori</button></div>
 </div>
 </div>
 </div>
@@ -113,7 +114,7 @@ Il sottotetto della palazzina diventa abitabile con <strong class="text-ink">3 a
 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-8">
 <div>
 <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-1.5">01 / L'Immobile — Posizione, Complesso Immobiliare, Punti di Forza & Galleria</div>
-<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Lo Stabile & Capitolato</h2>
+<h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Lo Stabile</h2>
 </div>
 <p class="text-[13px] sm:text-sm text-muted max-w-2xl text-justify leading-relaxed">Un lotto d'angolo tra Via Pizzi e Via Foggia, con due edifici separati dal cortile: la palazzina sulla strada e la manica dei loft sul fondo, lunga trenta metri. Due box auto completano la proprietà.</p>
 </div>
